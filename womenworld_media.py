@@ -17,7 +17,7 @@ from atproto import Client, models
 
 SOURCE = os.getenv(
     "SOURCE_ACCOUNT",
-    "tasha510.bsky.social"
+    "leonie04.bsky.social"
 ).lstrip("@")
 
 TARGET = os.getenv(
